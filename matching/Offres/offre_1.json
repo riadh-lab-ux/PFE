@@ -1,0 +1,8 @@
+{
+  "offre_id": 1,
+  "titre": "Senior Software Engineer",
+  "description": "We are looking for a Senior Software Engineer with strong backend development experience to join our growing team.",
+  "competences": ["Python", "Docker", "Kubernetes", "REST APIs", "Microservices", "GCP", "PostgreSQL"],
+  "experience_requise": "3+ years",
+  "diplome": "Bachelor in Computer Science"
+}

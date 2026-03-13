@@ -1,0 +1,8 @@
+{
+  "offre_id": 2,
+  "titre": "Data Scientist",
+  "description": "We are looking for a Data Scientist with strong experience in machine learning and data analysis to build predictive models.",
+  "competences": ["Python", "Machine Learning", "TensorFlow", "PyTorch", "SQL", "Deep Learning", "Pandas"],
+  "experience_requise": "2+ years",
+  "diplome": "Master in Data Science or related field"
+}

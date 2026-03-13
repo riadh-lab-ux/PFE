@@ -1,0 +1,26 @@
+# Environnements Python
+matching_env/
+venv/
+env/
+.env
+matching/sbert_finetuned/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Modèles lourds
+models/best_model.bin
+
+# Fichiers générés
+candidates.json
+*.log
+
+# HuggingFace cache
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db

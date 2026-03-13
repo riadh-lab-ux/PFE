@@ -1,0 +1,8 @@
+{
+  "offre_id": 3,
+  "titre": "Frontend Developer",
+  "description": "We are looking for a Frontend Developer with strong experience in modern JavaScript frameworks to build responsive web applications.",
+  "competences": ["JavaScript", "ReactJS", "HTML", "CSS", "jQuery", "Bootstrap", "REST APIs"],
+  "experience_requise": "2+ years",
+  "diplome": "Bachelor in Computer Science or related field"
+}
