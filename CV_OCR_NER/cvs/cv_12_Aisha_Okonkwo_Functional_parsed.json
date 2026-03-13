@@ -1,0 +1,27 @@
+{
+  "personal_info": {
+    "name": "Aisha Okonkwo",
+    "email": "aisha.okonkwo@safaricom.co.ke",
+    "location": "Nairobi, Kenya"
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Business Administration",
+      "college": "University of Nairobi Graduation",
+      "graduation_year": "2015"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Product Manager",
+      "company": "Safaric"
+    },
+    {
+      "position": "Senior Product Manager",
+      "company": "Safaricom PLC"
+    }
+  ],
+  "skills": [
+    "Product Roadmapping - Jira - SQL - Tableau - A/B Testing : OKRs - Agile - Mobile Money « M-Pesa API - Figma"
+  ]
+}

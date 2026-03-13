@@ -1,0 +1,25 @@
+{
+  "personal_info": {
+    "name": "Sophie Williams",
+    "email": "sophie. williams@outlook.co.uk +44 7700 900456",
+    "location": "London, England"
+  },
+  "education": [
+    {
+      "degree": "Master of Science in Data Science",
+      "college": "University College London",
+      "graduation_year": "2018"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Senior Data Scientist",
+      "company": "Barclays Bank PLC"
+    }
+  ],
+  "skills": [
+    "Python, R, SQL, Azure ML, XGBoost, scikit-learn, Tableau, Power BI, Spark, Docker",
+    "data",
+    "analytics"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "personal_info": {
+    "name": "Sara Johansson",
+    "email": "sara.johansson@student.chalmers.se",
+    "location": "Gothenburg, Sweden"
+  },
+  "education": [
+    {
+      "degree": "Master of Science in Computer Science and Engineering",
+      "college": "Chalmers University of Technology"
+    }
+  ],
+  "experience": [
+    {
+      "company": "AB"
+    }
+  ],
+  "skills": [
+    "Python - PyTorch - HuggingFace - scikit-learn - SQL - Git - Docker - Java - MATLAB -: LaTeX"
+  ]
+}

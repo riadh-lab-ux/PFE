@@ -1,0 +1,25 @@
+{
+  "personal_info": {
+    "name": "YUSU F HASSAN",
+    "email": "yusuf.hassan@freelance.ae +971 50 123 4567",
+    "location": "Dubai, UAE"
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "college": "American University of Sharjah",
+      "graduation_year": "2016"
+    }
+  ],
+  "experience": [
+    {
+      "position": "elance Full-Stack Developer"
+    },
+    {
+      "position": "Senior React Developer"
+    }
+  ],
+  "skills": [
+    "React : React Native - Node.js - TypeScript - PostgreSQL : Docker - AWS : GraphQL - Python : REST APIs"
+  ]
+}

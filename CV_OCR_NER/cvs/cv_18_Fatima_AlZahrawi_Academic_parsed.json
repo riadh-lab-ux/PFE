@@ -1,0 +1,32 @@
+{
+  "personal_info": {
+    "name": "Dr. Fatima Al-Zahrawi",
+    "email": "f.alzahrawi@kaust.edu.sa",
+    "location": "Riyach, saudi"
+  },
+  "education": [
+    {
+      "degree": "Doctor of Philosophy in Computer Science",
+      "college": "Abdullah University of Science and Technology ("
+    },
+    {
+      "college": "Stanford University"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Natural Language Processing"
+    },
+    {
+      "position": "Research Scientist"
+    },
+    {
+      "position": "Language"
+    }
+  ],
+  "skills": [
+    "NLP - Arabic NER",
+    "Learning",
+    "Python - PyTorch - HuggingFace - Arabic NLP : BERT - Multilingual Models - LaTeX - CUDA - R : Git"
+  ]
+}

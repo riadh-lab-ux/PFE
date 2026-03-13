@@ -1,0 +1,27 @@
+{
+  "personal_info": {
+    "name": "Kenji Tanaka",
+    "email": "kenji.tanaka@sony.co.jp +81 3 1234 5678",
+    "location": "TOkyo, Japan"
+  },
+  "education": [
+    {
+      "degree": "Master of Engineering in Robotics",
+      "college": "University of Tokyo",
+      "graduation_year": "2017"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Senior Robotics Engineer",
+      "company": "Sony Corporation"
+    },
+    {
+      "position": "Software",
+      "company": "Toyota Motor Corporation"
+    }
+  ],
+  "skills": [
+    "C++, Python, ROS2, SLAM, OpenCV, LiDAR, Sensor Fusion, Gazebo, Motion Planning, CMake"
+  ]
+}

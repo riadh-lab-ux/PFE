@@ -1,0 +1,26 @@
+{
+  "personal_info": {
+    "name": "CATHERINE OSEI",
+    "email": "catherine.osei@mtnghana.com",
+    "location": "Accra, Ghana"
+  },
+  "education": [
+    {
+      "degree": "Master of Business Administration (Technology Management",
+      "college": ") London Business School",
+      "graduation_year": "2004"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Chief Technology Officer",
+      "company": "MTN Ghana"
+    },
+    {
+      "company": "one"
+    }
+  ],
+  "skills": [
+    "Technology Strategy : P&L Management - Cloud Transformation - 5G Networks - Mobile Money - Digital Transformation - Python - AWS"
+  ]
+}

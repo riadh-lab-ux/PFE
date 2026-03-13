@@ -1,0 +1,26 @@
+{
+  "personal_info": {
+    "name": "Lukas Becker",
+    "email": "lukas.becker@bmw.de +49 89 12345678",
+    "location": "Munich, Germany"
+  },
+  "education": [
+    {
+      "degree": "Master of Science in Electrical Engineering",
+      "college": "Technical University of Munich",
+      "graduation_year": "2016"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Senior Embedded Software Engineer",
+      "company": "BMW Group"
+    },
+    {
+      "company": "Bosch GmbH"
+    }
+  ],
+  "skills": [
+    "C, C++, AUTOSAR, FreeRTOS, STM32, CANoe, MISRA C, Embedded Linux, JTAG, Python"
+  ]
+}

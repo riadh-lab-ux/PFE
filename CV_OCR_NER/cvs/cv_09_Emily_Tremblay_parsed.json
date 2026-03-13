@@ -1,0 +1,23 @@
+{
+  "personal_info": {
+    "name": "Emily Tremblay",
+    "email": "emily.tremblay@desjardins.com +1 514 555 0234",
+    "location": "ontreal, QC"
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Security",
+      "college": "McGill University Grad",
+      "graduation_year": "2017"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Senior Security Analyst",
+      "company": "Desjardins Group"
+    }
+  ],
+  "skills": [
+    "Splunk, Python, Penetration Testing, Nessus, CrowdStrike, MITRE ATT&CK;, ISO 27001, Incident Response"
+  ]
+}

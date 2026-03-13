@@ -1,0 +1,23 @@
+{
+  "personal_info": {
+    "name": "Chukwuemeka Okafor",
+    "email": "chukwuemeka.okafor@flutterwave.com +234 801",
+    "location": "Lagos, Nigeria"
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "college": "University of Lagos",
+      "graduation_year": "2018"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Backend Software Engineer",
+      "company": "utterwave"
+    }
+  ],
+  "skills": [
+    "Python, Django, PostgreSQL, Redis, REST APls, Node.js, React, Docker, Paystack, Celery"
+  ]
+}

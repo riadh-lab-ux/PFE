@@ -1,0 +1,23 @@
+{
+  "personal_info": {
+    "name": "Ayush Srivastava",
+    "email": "25432 srivastavs61@gmail.com",
+    "location": null
+  },
+  "education": [
+    {
+      "college": "JSSATE"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Web Developer"
+    }
+  ],
+  "skills": [
+    "C/C++ Programming o Designing (UI/UX &",
+    "(HTML",
+    "ILLS Frontend: ReactJS, Gatsby, jQuery, JavaScript, HTML, CSS, Materialize, Bootstrap, Bulma Backend: Flask Data Visualization: D3, Matplotlib Data Analysis: Pandas Cloud Suite: Google Cloud Platform Programming Languages: C++, C, Python Database: Oracle SQL Data Structures and Algorithms in C++ Agile/Scrum and Design thinking approaches",
+    "CSS"
+  ]
+}

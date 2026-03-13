@@ -1,0 +1,24 @@
+{
+  "personal_info": {
+    "name": "Alex Novak",
+    "email": "alex.novak@linuxkernel.dev +48 600 111 222",
+    "location": "Warsaw, Poland"
+  },
+  "education": [
+    {
+      "degree": "Master of Science in Computer Science",
+      "college": "Warsaw University of Technology",
+      "graduation_year": "2016"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Senior Linux Kernel Engineer",
+      "company": "Hat"
+    }
+  ],
+  "skills": [
+    "C | Linux Kernel | Assembly | GDB | Perf eBPF | Bash | Python | Git | QEMU | KVM",
+    "Linux kernel and systems"
+  ]
+}

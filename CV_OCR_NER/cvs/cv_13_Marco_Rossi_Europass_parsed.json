@@ -1,0 +1,25 @@
+{
+  "personal_info": {
+    "name": "Rossi, Marco",
+    "email": "marco.rossi@accenture.com",
+    "location": "Milan, Italy"
+  },
+  "education": [
+    {
+      "degree": "Master of Science in Business Administration",
+      "college": "INSTITUTION Bocconi University, Milan"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Senior SAP FICO Consultant EMPLOYER",
+      "company": "Accenture S"
+    },
+    {
+      "position": "SAP FICO Consultant EMPLOYER"
+    }
+  ],
+  "skills": [
+    "JOB-RELATED SAP S/4HANA, SAP FICO, ABAP, GL, AP, AR, Asset Accounting, SAP BW"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "personal_info": {
+    "name": "Rachel Kim",
+    "email": "rachel.kim@gmail.com : +1 647 555 0178",
+    "location": "Toronto, ON,"
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Commerce in Finance",
+      "college": "McGill University",
+      "graduation_year": "2018"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Investment Banking Analyst",
+      "company": "TD Securities"
+    }
+  ],
+  "skills": [
+    "Python - SQL : Apache Airflow - dbt - Snowflake - Excel - VBA : Tableau - Bloomberg - Financial Modelling"
+  ]
+}

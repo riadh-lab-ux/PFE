@@ -1,0 +1,24 @@
+{
+  "personal_info": {
+    "name": "Camille Dubois",
+    "email": "camille.dubois@gmail.com +33 6 12",
+    "location": "Paris, France"
+  },
+  "education": [
+    {
+      "degree": "Master of Science in Artificial Intelligence",
+      "college": "Ecole Polytechnique Grad",
+      "graduation_year": "2018"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Machine Learning Engineer",
+      "company": "NP Paribas"
+    }
+  ],
+  "skills": [
+    "Python, PyTorch, HuggingFace, Transformers, MLflow, scikit-learn, SQL, Docker, Kubernetes, NLP",
+    "machine learning and data science"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "personal_info": {
+    "name": "Fernanda Costa",
+    "email": "fernanda.costa@nubank.com.br +55 11 99876 5432",
+    "location": "Sao Paulo, SP"
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Science in Information Systems",
+      "college": "University of Sao Paulo",
+      "graduation_year": "2017"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Senior Data Engineer",
+      "company": "ubank"
+    }
+  ],
+  "skills": [
+    "Python, Apache Spark, Kafka, Airflow, dbt, AWS Redshift, S3, SQL, PostgreSQL, Docker"
+  ]
+}

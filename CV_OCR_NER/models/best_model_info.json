@@ -1,0 +1,33 @@
+{
+  "model_name": "roberta-base",
+  "val_entity_f1": 0.826,
+  "all_results": {
+    "bert": {
+      "model_name": "bert-base-uncased",
+      "val_f1": 0.8248
+    },
+    "roberta": {
+      "model_name": "roberta-base",
+      "val_f1": 0.826
+    },
+    "deberta": {
+      "model_name": "microsoft/deberta-v3-base",
+      "val_f1": 0.0
+    }
+  },
+  "num_labels": 12,
+  "tag2idx": {
+    "UNKNOWN": 0,
+    "O": 1,
+    "Name": 2,
+    "Degree": 3,
+    "Skills": 4,
+    "College Name": 5,
+    "Email Address": 6,
+    "Designation": 7,
+    "Companies worked at": 8,
+    "Graduation Year": 9,
+    "Years of Experience": 10,
+    "Location": 11
+  }
+}

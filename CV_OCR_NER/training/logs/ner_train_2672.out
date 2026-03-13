@@ -1,0 +1,110 @@
+==========================================
+Job ID  : 2672
+Node    : arcadia-slurm-node-3
+GPU     : NVIDIA H100 NVL, 95830 MiB
+Start   : Sat Feb 28 12:02:33 PM UTC 2026
+==========================================
+[INFO] Device: cuda
+[INFO] GPU: NVIDIA H100 NVL MIG 1g.12gb
+
+[INFO] Loading dataset from dataset.json ...
+[INFO] Total: 1197 | Train: 958 | Val: 239
+[INFO] Entity labels (10): ['Name', 'Degree', 'Skills', 'College Name', 'Email Address', 'Designation', 'Companies worked at', 'Graduation Year', 'Years of Experience', 'Location']
+
+================================================================
+  MODEL: bert-base-uncased
+================================================================
+[bert] Loading tokenizer ...
+[bert] Loading model ...
+[bert] Steps/epoch=120 | Total=600 | Warmup=60
+
+[bert] Epoch 1 | Train loss: 0.5325 | Train acc: 0.7438
+[bert] Epoch 1 | Val loss: 0.1063 | Val acc: 0.9086 | Val entity F1: 0.7768
+  ✓ New best F1=0.7768 — saved to ./models/best_bert.bin
+
+[bert] Epoch 2 | Train loss: 0.0833 | Train acc: 0.9260
+[bert] Epoch 2 | Val loss: 0.0760 | Val acc: 0.9219 | Val entity F1: 0.8036
+  ✓ New best F1=0.8036 — saved to ./models/best_bert.bin
+
+[bert] Epoch 3 | Train loss: 0.0608 | Train acc: 0.9429
+[bert] Epoch 3 | Val loss: 0.0708 | Val acc: 0.9274 | Val entity F1: 0.8096
+  ✓ New best F1=0.8096 — saved to ./models/best_bert.bin
+
+[bert] Epoch 4 | Train loss: 0.0508 | Train acc: 0.9510
+[bert] Epoch 4 | Val loss: 0.0695 | Val acc: 0.9271 | Val entity F1: 0.8242
+  ✓ New best F1=0.8242 — saved to ./models/best_bert.bin
+
+[bert] Epoch 5 | Train loss: 0.0430 | Train acc: 0.9579
+[bert] Epoch 5 | Val loss: 0.0680 | Val acc: 0.9301 | Val entity F1: 0.8248
+  ✓ New best F1=0.8248 — saved to ./models/best_bert.bin
+
+[bert] Final validation classification report:
+                     precision    recall  f1-score   support
+
+               Name       1.00      0.99      0.99       896
+             Degree       0.92      0.96      0.94      1339
+             Skills       0.96      0.88      0.92      4309
+       College Name       0.87      0.92      0.90      1199
+      Email Address       0.93      0.96      0.95      3216
+        Designation       0.73      0.65      0.69      1006
+Companies worked at       0.82      0.74      0.78      1167
+    Graduation Year       0.71      0.79      0.75       240
+Years of Experience       0.00      0.00      0.00        10
+           Location       0.93      0.89      0.91       942
+
+          micro avg       0.91      0.89      0.90     14324
+          macro avg       0.79      0.78      0.78     14324
+       weighted avg       0.91      0.89      0.90     14324
+
+[bert] Best val entity F1 = 0.8248
+
+================================================================
+  MODEL: roberta-base
+================================================================
+[roberta] Loading tokenizer ...
+[roberta] Loading model ...
+[roberta] Steps/epoch=120 | Total=600 | Warmup=60
+
+[roberta] Epoch 1 | Train loss: 0.6768 | Train acc: 0.7029
+[roberta] Epoch 1 | Val loss: 0.1002 | Val acc: 0.9173 | Val entity F1: 0.7803
+  ✓ New best F1=0.7803 — saved to ./models/best_roberta.bin
+
+[roberta] Epoch 2 | Train loss: 0.0870 | Train acc: 0.9345
+[roberta] Epoch 2 | Val loss: 0.0801 | Val acc: 0.9300 | Val entity F1: 0.8005
+  ✓ New best F1=0.8005 — saved to ./models/best_roberta.bin
+
+[roberta] Epoch 3 | Train loss: 0.0669 | Train acc: 0.9452
+[roberta] Epoch 3 | Val loss: 0.0835 | Val acc: 0.9300 | Val entity F1: 0.8194
+  ✓ New best F1=0.8194 — saved to ./models/best_roberta.bin
+
+[roberta] Epoch 4 | Train loss: 0.0552 | Train acc: 0.9535
+[roberta] Epoch 4 | Val loss: 0.0724 | Val acc: 0.9349 | Val entity F1: 0.8133
+
+[roberta] Epoch 5 | Train loss: 0.0477 | Train acc: 0.9592
+[roberta] Epoch 5 | Val loss: 0.0734 | Val acc: 0.9359 | Val entity F1: 0.8260
+  ✓ New best F1=0.8260 — saved to ./models/best_roberta.bin
+
+[roberta] Final validation classification report:
+                     precision    recall  f1-score   support
+
+               Name       1.00      0.99      1.00      1152
+             Degree       0.96      0.98      0.97      1449
+             Skills       0.95      0.87      0.91      4036
+       College Name       0.90      0.96      0.93      1483
+      Email Address       0.95      0.94      0.94      3471
+        Designation       0.70      0.69      0.69      1175
+Companies worked at       0.83      0.74      0.79      1355
+    Graduation Year       0.67      0.67      0.67       235
+Years of Experience       0.00      0.00      0.00        10
+           Location       0.90      0.92      0.91      1111
+
+          micro avg       0.91      0.89      0.90     15477
+          macro avg       0.79      0.78      0.78     15477
+       weighted avg       0.91      0.89      0.90     15477
+
+[roberta] Best val entity F1 = 0.8260
+
+================================================================
+  MODEL: microsoft/deberta-v3-base
+================================================================
+[deberta] Loading tokenizer ...

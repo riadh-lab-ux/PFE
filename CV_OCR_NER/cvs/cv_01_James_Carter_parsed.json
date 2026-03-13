@@ -1,0 +1,26 @@
+{
+  "personal_info": {
+    "name": "James Carter",
+    "email": "james.carter@gmail.com +1415 555 01",
+    "location": "San Francisco, CA"
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "college": "Stanford University Grad",
+      "graduation_year": "2017"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Senior Software Engineer",
+      "company": "Google LLC"
+    },
+    {
+      "company": "Dropbox"
+    }
+  ],
+  "skills": [
+    "Python, Go, Kubernetes, Docker, PostgreSQL, Redis, GCP, REST APIs, Microservices, Git"
+  ]
+}

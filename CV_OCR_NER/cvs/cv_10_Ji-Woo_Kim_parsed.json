@@ -1,0 +1,23 @@
+{
+  "personal_info": {
+    "name": "Ji-Woo Kim",
+    "email": "jiwoo.kim@samsung.com +82 2 1234 5678",
+    "location": "Seoul, South Korea"
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Science in Software Engineering",
+      "college": "Seoul National University",
+      "graduation_year": "2015"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Senior Android Engineer",
+      "company": "Samsung Electronics"
+    }
+  ],
+  "skills": [
+    "Kotlin, Android SDK, Jetpack Compose, Room, Hilt, Coroutines, Firebase, MVVM, Retrofit, Git"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "personal_info": {
+    "name": "Arjun Sharma",
+    "email": "arjun.sharma@infosys.com +91 98450 12345",
+    "location": "Béngaluru,"
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Engineering in Information Technology",
+      "college": "Indian Institute of Technology Bombay",
+      "graduation_year": "2017"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Software Development Engineer",
+      "company": "Infosys Limited"
+    }
+  ],
+  "skills": [
+    "Java, Spring Boot, Microservices, Docker, Jenkins, Kubernetes, PostgreSQL, Kafka, REST APIs, Agile"
+  ]
+}

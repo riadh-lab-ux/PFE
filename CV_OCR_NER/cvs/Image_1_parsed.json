@@ -1,0 +1,24 @@
+{
+  "personal_info": {
+    "name": "Diana Dawa",
+    "email": "diana@novoresume.com",
+    "location": "Palo Alto, CA"
+  },
+  "education": [
+    {
+      "degree": "Master of Science in Computer Science and Informatics",
+      "college": "San Francisco University",
+      "graduation_year": "2016"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Data Scientist",
+      "company": "Future Energy Ltd"
+    }
+  ],
+  "skills": [
+    "scripting languages, including Python and Java",
+    "Operating System: Windows, MacOS, Linux Database/Server: My SQL, Postgres, SQL Server Programming Language: Python, scikit-learn, Python, OpenCV, D3.js, H20.ai, Spark, Hadoop, R Programming, Django, Angular.js, HTML, SQL, JavaScript, PHP Other Software/Tools: Tableau, Deep Learning, Machine Learning, IP Cameras, AWS Services"
+  ]
+}

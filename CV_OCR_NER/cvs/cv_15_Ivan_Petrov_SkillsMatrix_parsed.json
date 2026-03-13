@@ -1,0 +1,27 @@
+{
+  "personal_info": {
+    "name": "Ivan Petrov",
+    "email": "ivan.petrov@avast.com",
+    "location": "Prague, Czech Republic"
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Science in Software Engineering",
+      "college": "Czech Technical University",
+      "graduation_year": "2015"
+    }
+  ],
+  "experience": [
+    {
+      "position": "DevOps Engineer",
+      "company": "Avast Software"
+    },
+    {
+      "position": "Senior DevOps Engineer",
+      "company": "Oracle"
+    }
+  ],
+  "skills": [
+    "Kubernetes Terraform Docker Python Azure DevOps Ansible Prometheus Bash Jenkins PostgreSQL"
+  ]
+}
